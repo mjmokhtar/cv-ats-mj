@@ -340,8 +340,7 @@ export const RESUME_DATA = {
         "Typescript"
       ],
       description:
-        " J2ME Retro is a free archive of classic Java 2 Micro Edition (J2ME) mobile games. Remember the golden era of mobile gaming before smartphones? We're bringing it back! Download hundreds of legendary Gameloft titles and play them on J2ME emulators. Nostalgia guaranteed!",
-      logo: JarockiMeLogo,
+        "J2ME Retro is a free archive of classic Java 2 Micro Edition (J2ME) mobile games. Remember the golden era of mobile gaming before smartphones? We're bringing it back! Browse 241 legendary titles, including Gameloft classics, and play them instantly in your browser with the built-in emulator, no install needed. You can still download the original JAR files too. Nostalgia guaranteed!",      logo: JarockiMeLogo,
       link: {
         label: "github.com",
         href: "https://j2me-retro.mjmokhtar.cloud",
