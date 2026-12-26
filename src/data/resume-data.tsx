@@ -183,7 +183,7 @@ export const RESUME_DATA = {
         "Rapsberry PI"
       ],
       description:
-        "Developed a hardware-software integrated platform for real-time trainset tracking and condition monitoring. Implemented RESTful APIs and edge gateways (ESP32 and Raspberry Pi) enabling <2s latency data updates and seamless cloud synchronization.",
+        "Built a prototype hardware-software platform for trainset tracking and condition monitoring: an edge unit (ESP32 and Raspberry Pi with GPS, accelerometer and 4G) sends data through RESTful APIs to a MySQL database and a live dashboard. Tested as a single-unit prototype.",
       logo: MonitoLogo,
       link: {
         label: "github.com",
